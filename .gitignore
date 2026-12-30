@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Environments & caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+tmp_*/
+*.log
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets
+.env
+.env.*
+
+# Large binary checkpoints & raw API caches
+artifacts/*.pt
+artifacts/*.onnx
+artifacts/frontier_cache_*
+artifacts/smoke_*

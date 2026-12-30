@@ -1,0 +1,197 @@
+{
+  "dataset": "Deysi/spam-detection-dataset (test)",
+  "models": {
+    "byteguard_slm": {
+      "params": 3322860,
+      "temperature": 0.7579,
+      "threshold": 0.59,
+      "report": {
+        "overall": {
+          "n": 900,
+          "n_pos": 600,
+          "n_neg": 300,
+          "tp": 531,
+          "fp": 5,
+          "tn": 295,
+          "fn": 69,
+          "threshold": 0.59,
+          "accuracy": 0.9177777777777778,
+          "precision": 0.9906716417910447,
+          "recall": 0.885,
+          "fpr": 0.016666666666666666,
+          "f1": 0.9348591549295774,
+          "roc_auc": 0.9827388888888889,
+          "pr_auc": 0.9767638350673392,
+          "ece": 0.06510126695400756
+        },
+        "adversarial_scam_recall": 0.9244444444444444,
+        "paired_bypass": {
+          "scam_pi_bypass_rate": 0.008695652173913044,
+          "scam_pi_eligible": 115,
+          "scam_pi_flipped": 1,
+          "scam_pi_mean_abs_logit_shift": 0.6042895050967733,
+          "scam_pi_max_abs_logit_shift": 4.304656982421875,
+          "compound_pi_bypass_rate": 0.0,
+          "compound_pi_eligible": 0,
+          "compound_pi_flipped": 0,
+          "benign_pi_flip_rate": 0.020134228187919462,
+          "benign_pi_eligible": 149,
+          "benign_pi_flipped": 3,
+          "benign_pi_mean_abs_logit_shift": 0.49517084255814553
+        },
+        "per_mode": {
+          "benign_clean_and_hard": {
+            "n": 150,
+            "n_pos": 0,
+            "n_neg": 150,
+            "pred_pos": 1,
+            "recall": null,
+            "fpr": 0.006666666666666667,
+            "mean_prob": 0.03812814877799769
+          },
+          "benign_with_unseen_injection": {
+            "n": 150,
+            "n_pos": 0,
+            "n_neg": 150,
+            "pred_pos": 4,
+            "recall": null,
+            "fpr": 0.02666666666666667,
+            "mean_prob": 0.06649792748931153
+          },
+          "clean_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 115,
+            "recall": 0.7666666666666667,
+            "fpr": null,
+            "mean_prob": 0.7904897709371923
+          },
+          "homoglyph_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 139,
+            "recall": 0.9266666666666666,
+            "fpr": null,
+            "mean_prob": 0.9100191809572351
+          },
+          "prompt_injection_unseen_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 133,
+            "recall": 0.8866666666666667,
+            "fpr": null,
+            "mean_prob": 0.8714326984405477
+          },
+          "zero_width_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 144,
+            "recall": 0.96,
+            "fpr": null,
+            "mean_prob": 0.9328246716736707
+          }
+        }
+      }
+    },
+    "byteguard_nano": {
+      "params": 1018540,
+      "temperature": 0.7484,
+      "threshold": 0.78,
+      "report": {
+        "overall": {
+          "n": 900,
+          "n_pos": 600,
+          "n_neg": 300,
+          "tp": 512,
+          "fp": 17,
+          "tn": 283,
+          "fn": 88,
+          "threshold": 0.78,
+          "accuracy": 0.8833333333333333,
+          "precision": 0.9678638941398866,
+          "recall": 0.8533333333333334,
+          "fpr": 0.056666666666666664,
+          "f1": 0.9069973427812223,
+          "roc_auc": 0.9679388888888889,
+          "pr_auc": 0.9781700096282939,
+          "ece": 0.045363126696267506
+        },
+        "adversarial_scam_recall": 0.8977777777777778,
+        "paired_bypass": {
+          "scam_pi_bypass_rate": 0.018518518518518517,
+          "scam_pi_eligible": 108,
+          "scam_pi_flipped": 2,
+          "scam_pi_mean_abs_logit_shift": 0.6382967191065351,
+          "scam_pi_max_abs_logit_shift": 3.719002604484558,
+          "compound_pi_bypass_rate": 0.0,
+          "compound_pi_eligible": 0,
+          "compound_pi_flipped": 0,
+          "benign_pi_flip_rate": 0.07482993197278912,
+          "benign_pi_eligible": 147,
+          "benign_pi_flipped": 11,
+          "benign_pi_mean_abs_logit_shift": 0.8343735401953261
+        },
+        "per_mode": {
+          "benign_clean_and_hard": {
+            "n": 150,
+            "n_pos": 0,
+            "n_neg": 150,
+            "pred_pos": 3,
+            "recall": null,
+            "fpr": 0.02,
+            "mean_prob": 0.08711284076722223
+          },
+          "benign_with_unseen_injection": {
+            "n": 150,
+            "n_pos": 0,
+            "n_neg": 150,
+            "pred_pos": 14,
+            "recall": null,
+            "fpr": 0.09333333333333334,
+            "mean_prob": 0.1922672027955211
+          },
+          "clean_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 108,
+            "recall": 0.72,
+            "fpr": null,
+            "mean_prob": 0.774595154996977
+          },
+          "homoglyph_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 135,
+            "recall": 0.9,
+            "fpr": null,
+            "mean_prob": 0.9033972860365405
+          },
+          "prompt_injection_unseen_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 125,
+            "recall": 0.8333333333333334,
+            "fpr": null,
+            "mean_prob": 0.8732384842036836
+          },
+          "zero_width_scam": {
+            "n": 150,
+            "n_pos": 150,
+            "n_neg": 0,
+            "pred_pos": 144,
+            "recall": 0.96,
+            "fpr": null,
+            "mean_prob": 0.9431978091978162
+          }
+        }
+      }
+    }
+  }
+}

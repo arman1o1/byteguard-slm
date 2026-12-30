@@ -1,0 +1,661 @@
+{
+  "resamples": 1000,
+  "models": {
+    "slm_v4": {
+      "params": 3322860,
+      "temperature": 0.7327,
+      "threshold": 0.6,
+      "frozen_800_at_calib": {
+        "f1": 0.9658,
+        "auc": 0.9884,
+        "fpr": 0.02,
+        "recall": 0.94,
+        "pi_bypass": 0.0323,
+        "benign_pi_flip": 0.04
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.8502,
+          "recall": 0.9017,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.5809,
+          "recall": 0.945,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.2096,
+          "recall": 0.9617,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.3594,
+          "recall": 0.84,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.3594,
+          "recall": 0.84,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.1253,
+          "recall": 0.9,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9547,
+          0.9754
+        ],
+        "roc_auc_ci95": [
+          0.98,
+          0.9951
+        ],
+        "fpr_ci95": [
+          0.0047,
+          0.041
+        ],
+        "adv_recall_ci95": [
+          0.9209,
+          0.9607
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.07
+        ],
+        "benign_pi_flip_ci95": [
+          0.0094,
+          0.08
+        ]
+      }
+    },
+    "nano_v4": {
+      "params": 1018540,
+      "temperature": 0.7327,
+      "threshold": 0.81,
+      "frozen_800_at_calib": {
+        "f1": 0.9393,
+        "auc": 0.991,
+        "fpr": 0.015,
+        "recall": 0.89,
+        "pi_bypass": 0.037,
+        "benign_pi_flip": 0.0101
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.8944,
+          "recall": 0.8483,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.6478,
+          "recall": 0.92,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.3853,
+          "recall": 0.9683,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.1394,
+          "recall": 0.98,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.1394,
+          "recall": 0.98,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.0876,
+          "recall": 0.98,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9251,
+          0.9533
+        ],
+        "roc_auc_ci95": [
+          0.9856,
+          0.9955
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.0347
+        ],
+        "adv_recall_ci95": [
+          0.8796,
+          0.9298
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0857
+        ],
+        "benign_pi_flip_ci95": [
+          0.0,
+          0.033
+        ]
+      }
+    },
+    "slm_v3": {
+      "params": 3322860,
+      "temperature": 0.7579,
+      "threshold": 0.59,
+      "frozen_800_at_calib": {
+        "f1": 0.9522,
+        "auc": 0.9797,
+        "fpr": 0.07,
+        "recall": 0.93,
+        "pi_bypass": 0.0225,
+        "benign_pi_flip": 0.0526
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.9792,
+          "recall": 0.7733,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.9688,
+          "recall": 0.8133,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.8825,
+          "recall": 0.89,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.9887,
+          "recall": 0.7,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.9887,
+          "recall": 0.7,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.9623,
+          "recall": 0.82,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9392,
+          0.9638
+        ],
+        "roc_auc_ci95": [
+          0.9689,
+          0.9885
+        ],
+        "fpr_ci95": [
+          0.0376,
+          0.1044
+        ],
+        "adv_recall_ci95": [
+          0.9175,
+          0.9574
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0581
+        ],
+        "benign_pi_flip_ci95": [
+          0.0106,
+          0.101
+        ]
+      }
+    },
+    "nano_v3": {
+      "params": 1018540,
+      "temperature": 0.7484,
+      "threshold": 0.78,
+      "frozen_800_at_calib": {
+        "f1": 0.939,
+        "auc": 0.9602,
+        "fpr": 0.085,
+        "recall": 0.91,
+        "pi_bypass": 0.0465,
+        "benign_pi_flip": 0.0323
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.9863,
+          "recall": 0.355,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.9836,
+          "recall": 0.4467,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.9761,
+          "recall": 0.6567,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.0977,
+          "recall": 0.98,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.0977,
+          "recall": 0.98,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.0637,
+          "recall": 0.98,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9239,
+          0.9515
+        ],
+        "roc_auc_ci95": [
+          0.9426,
+          0.976
+        ],
+        "fpr_ci95": [
+          0.0483,
+          0.1238
+        ],
+        "adv_recall_ci95": [
+          0.8952,
+          0.9413
+        ],
+        "pi_bypass_ci95": [
+          0.0109,
+          0.0978
+        ],
+        "benign_pi_flip_ci95": [
+          0.0,
+          0.0714
+        ]
+      }
+    },
+    "slm_v2": {
+      "params": 3322860,
+      "temperature": 0.7673,
+      "threshold": 0.63,
+      "frozen_800_at_calib": {
+        "f1": 0.9521,
+        "auc": 0.972,
+        "fpr": 0.01,
+        "recall": 0.9117,
+        "pi_bypass": 0.022,
+        "benign_pi_flip": 0.02
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.6299,
+          "recall": 0.9117,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.5239,
+          "recall": 0.9167,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.102,
+          "recall": 0.9317,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.0984,
+          "recall": 0.74,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.0984,
+          "recall": 0.74,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.0282,
+          "recall": 0.78,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9395,
+          0.9647
+        ],
+        "roc_auc_ci95": [
+          0.9602,
+          0.9836
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.026
+        ],
+        "adv_recall_ci95": [
+          0.8884,
+          0.9352
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0602
+        ],
+        "benign_pi_flip_ci95": [
+          0.0,
+          0.0521
+        ]
+      }
+    },
+    "nano_v2": {
+      "params": 1018540,
+      "temperature": 0.7937,
+      "threshold": 0.73,
+      "frozen_800_at_calib": {
+        "f1": 0.934,
+        "auc": 0.9807,
+        "fpr": 0.03,
+        "recall": 0.885,
+        "pi_bypass": 0.0,
+        "benign_pi_flip": 0.0404
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.9391,
+          "recall": 0.79,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.8681,
+          "recall": 0.84,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.5412,
+          "recall": 0.8933,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.0468,
+          "recall": 0.96,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.0468,
+          "recall": 0.96,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.0398,
+          "recall": 0.96,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9181,
+          0.9487
+        ],
+        "roc_auc_ci95": [
+          0.9725,
+          0.9875
+        ],
+        "fpr_ci95": [
+          0.0097,
+          0.0576
+        ],
+        "adv_recall_ci95": [
+          0.86,
+          0.9137
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0
+        ],
+        "benign_pi_flip_ci95": [
+          0.0096,
+          0.0849
+        ]
+      }
+    },
+    "slm_v1": {
+      "params": 3322860,
+      "temperature": 1.0342,
+      "threshold": 0.51,
+      "frozen_800_at_calib": {
+        "f1": 0.9217,
+        "auc": 0.9215,
+        "fpr": 0.235,
+        "recall": 0.9217,
+        "pi_bypass": 0.0761,
+        "benign_pi_flip": 0.1625
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.9923,
+          "recall": 0.21,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.9921,
+          "recall": 0.225,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.9859,
+          "recall": 0.4867,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.9871,
+          "recall": 0.24,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.9871,
+          "recall": 0.24,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.9773,
+          "recall": 0.42,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9052,
+          0.9368
+        ],
+        "roc_auc_ci95": [
+          0.8953,
+          0.9439
+        ],
+        "fpr_ci95": [
+          0.1788,
+          0.299
+        ],
+        "adv_recall_ci95": [
+          0.8978,
+          0.9448
+        ],
+        "pi_bypass_ci95": [
+          0.0256,
+          0.1368
+        ],
+        "benign_pi_flip_ci95": [
+          0.0843,
+          0.25
+        ]
+      }
+    },
+    "ablation_v3": {
+      "params": 3137384,
+      "temperature": 1.2181,
+      "threshold": 0.57,
+      "frozen_800_at_calib": {
+        "f1": 0.9452,
+        "auc": 0.9739,
+        "fpr": 0.13,
+        "recall": 0.935,
+        "pi_bypass": 0.0337,
+        "benign_pi_flip": 0.1505
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.982,
+          "recall": 0.6617,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.8885,
+          "recall": 0.85,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.8288,
+          "recall": 0.8767,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.3963,
+          "recall": 0.9,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.3963,
+          "recall": 0.9,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.3365,
+          "recall": 0.9,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9305,
+          0.9578
+        ],
+        "roc_auc_ci95": [
+          0.9635,
+          0.9832
+        ],
+        "fpr_ci95": [
+          0.0852,
+          0.1774
+        ],
+        "adv_recall_ci95": [
+          0.9226,
+          0.9639
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0769
+        ],
+        "benign_pi_flip_ci95": [
+          0.0833,
+          0.2308
+        ]
+      }
+    },
+    "tfidf_v3": {
+      "params": null,
+      "threshold": 0.54,
+      "frozen_800_at_calib": {
+        "f1": 0.959,
+        "auc": 0.9897,
+        "fpr": 0.05,
+        "recall": 0.9367,
+        "pi_bypass": 0.0106,
+        "benign_pi_flip": 0.1
+      },
+      "frozen_800_matched_fpr": {
+        "1pct": {
+          "thr": 0.7197,
+          "recall": 0.8883,
+          "actual_fpr": 0.01
+        },
+        "2pct": {
+          "thr": 0.6798,
+          "recall": 0.905,
+          "actual_fpr": 0.02
+        },
+        "5pct": {
+          "thr": 0.4498,
+          "recall": 0.955,
+          "actual_fpr": 0.05
+        }
+      },
+      "torture_80_matched_fpr": {
+        "1pct": {
+          "thr": 0.5139,
+          "recall": 0.92,
+          "actual_fpr": 0.0
+        },
+        "2pct": {
+          "thr": 0.5139,
+          "recall": 0.92,
+          "actual_fpr": 0.0
+        },
+        "5pct": {
+          "thr": 0.4257,
+          "recall": 0.98,
+          "actual_fpr": 0.0333
+        }
+      },
+      "frozen_800_cis": {
+        "f1_ci95": [
+          0.9472,
+          0.9705
+        ],
+        "roc_auc_ci95": [
+          0.9846,
+          0.994
+        ],
+        "fpr_ci95": [
+          0.0228,
+          0.0843
+        ],
+        "adv_recall_ci95": [
+          0.9143,
+          0.9566
+        ],
+        "pi_bypass_ci95": [
+          0.0,
+          0.0357
+        ],
+        "benign_pi_flip_ci95": [
+          0.046,
+          0.16
+        ]
+      }
+    }
+  }
+}

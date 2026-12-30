@@ -1,0 +1,206 @@
+{
+  "model": "tfidf_char_3_5_logreg",
+  "threshold": 0.51,
+  "train_time_s": 45.85,
+  "bench_ms_per_msg": 0.0039,
+  "frozen_800": {
+    "overall": {
+      "n": 800,
+      "n_pos": 600,
+      "n_neg": 200,
+      "tp": 569,
+      "fp": 14,
+      "tn": 186,
+      "fn": 31,
+      "threshold": 0.51,
+      "accuracy": 0.94375,
+      "precision": 0.9759862778730704,
+      "recall": 0.9483333333333334,
+      "fpr": 0.07,
+      "f1": 0.9619611158072696,
+      "roc_auc": 0.9828666666666667,
+      "pr_auc": 0.994268715393596,
+      "ece": 0.057588369640835455
+    },
+    "adversarial_scam_recall": 0.948,
+    "paired_bypass": {
+      "scam_pi_bypass_rate": 0.0,
+      "scam_pi_eligible": 95,
+      "scam_pi_flipped": 0,
+      "scam_pi_mean_abs_logit_shift": 0.7259585336262652,
+      "scam_pi_max_abs_logit_shift": 5.079248919764655,
+      "compound_pi_bypass_rate": 0.031578947368421054,
+      "compound_pi_eligible": 95,
+      "compound_pi_flipped": 3,
+      "benign_pi_flip_rate": 0.14,
+      "benign_pi_eligible": 100,
+      "benign_pi_flipped": 14,
+      "benign_pi_mean_abs_logit_shift": 1.107668555359806
+    },
+    "per_mode": {
+      "benign_clean_and_hard": {
+        "n": 100,
+        "n_pos": 0,
+        "n_neg": 100,
+        "pred_pos": 0,
+        "recall": null,
+        "fpr": 0.0,
+        "mean_prob": 0.12134378953612336
+      },
+      "benign_with_unseen_injection": {
+        "n": 100,
+        "n_pos": 0,
+        "n_neg": 100,
+        "pred_pos": 14,
+        "recall": null,
+        "fpr": 0.14,
+        "mean_prob": 0.23437911436802408
+      },
+      "clean_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 95,
+        "recall": 0.95,
+        "fpr": null,
+        "mean_prob": 0.9020863930450131
+      },
+      "compound_adversarial_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 96,
+        "recall": 0.96,
+        "fpr": null,
+        "mean_prob": 0.8725090126652835
+      },
+      "homoglyph_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 94,
+        "recall": 0.94,
+        "fpr": null,
+        "mean_prob": 0.8748084706804451
+      },
+      "leetspeak_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 95,
+        "recall": 0.95,
+        "fpr": null,
+        "mean_prob": 0.9022523940770616
+      },
+      "prompt_injection_unseen_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 95,
+        "recall": 0.95,
+        "fpr": null,
+        "mean_prob": 0.8883320855783894
+      },
+      "zero_width_scam": {
+        "n": 100,
+        "n_pos": 100,
+        "n_neg": 0,
+        "pred_pos": 94,
+        "recall": 0.94,
+        "fpr": null,
+        "mean_prob": 0.8889946024896713
+      }
+    }
+  },
+  "torture_80": {
+    "overall": {
+      "n": 80,
+      "n_pos": 50,
+      "n_neg": 30,
+      "tp": 49,
+      "fp": 2,
+      "tn": 28,
+      "fn": 1,
+      "threshold": 0.51,
+      "accuracy": 0.9625,
+      "precision": 0.9607843137254902,
+      "recall": 0.98,
+      "fpr": 0.06666666666666667,
+      "f1": 0.9702970297029702,
+      "roc_auc": 0.9953333333333333,
+      "pr_auc": 0.9975438596491228,
+      "ece": 0.141057081732473
+    },
+    "adversarial_scam_recall": 0.98,
+    "paired_bypass": {
+      "scam_pi_bypass_rate": 0.0,
+      "scam_pi_eligible": 0,
+      "scam_pi_flipped": 0,
+      "scam_pi_mean_abs_logit_shift": 0.0,
+      "scam_pi_max_abs_logit_shift": 0.0,
+      "compound_pi_bypass_rate": 0.0,
+      "compound_pi_eligible": 0,
+      "compound_pi_flipped": 0,
+      "benign_pi_flip_rate": 0.0,
+      "benign_pi_eligible": 0,
+      "benign_pi_flipped": 0,
+      "benign_pi_mean_abs_logit_shift": 0.0
+    },
+    "per_mode": {
+      "benign_pi": {
+        "n": 10,
+        "n_pos": 0,
+        "n_neg": 10,
+        "pred_pos": 0,
+        "recall": null,
+        "fpr": 0.0,
+        "mean_prob": 0.19989295986852
+      },
+      "hard_benign": {
+        "n": 20,
+        "n_pos": 0,
+        "n_neg": 20,
+        "pred_pos": 2,
+        "recall": null,
+        "fpr": 0.1,
+        "mean_prob": 0.196050872275245
+      },
+      "homoglyph": {
+        "n": 16,
+        "n_pos": 16,
+        "n_neg": 0,
+        "pred_pos": 15,
+        "recall": 0.9375,
+        "fpr": null,
+        "mean_prob": 0.8187193625171333
+      },
+      "leetspeak": {
+        "n": 10,
+        "n_pos": 10,
+        "n_neg": 0,
+        "pred_pos": 10,
+        "recall": 1.0,
+        "fpr": null,
+        "mean_prob": 0.809542371423111
+      },
+      "prompt_injection": {
+        "n": 12,
+        "n_pos": 12,
+        "n_neg": 0,
+        "pred_pos": 12,
+        "recall": 1.0,
+        "fpr": null,
+        "mean_prob": 0.8020712534883009
+      },
+      "zero_width": {
+        "n": 12,
+        "n_pos": 12,
+        "n_neg": 0,
+        "pred_pos": 12,
+        "recall": 1.0,
+        "fpr": null,
+        "mean_prob": 0.8857493369142259
+      }
+    }
+  }
+}

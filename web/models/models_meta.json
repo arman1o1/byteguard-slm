@@ -1,0 +1,28 @@
+{
+  "standard": {
+    "path": "./models/byteguard_slm_int8.onnx",
+    "label": "3.32M",
+    "params": 3322860,
+    "temperature": 0.7327,
+    "threshold": 0.6,
+    "max_seq_len": 512,
+    "size_mb": 3.86,
+    "adv_recall": 0.946,
+    "fpr": 0.02,
+    "pi_bypass": 0.021505,
+    "cpu_ms": 50.44
+  },
+  "nano": {
+    "path": "./models/byteguard_nano_int8.onnx",
+    "label": "1.02M",
+    "params": 1018540,
+    "temperature": 0.7327,
+    "threshold": 0.81,
+    "max_seq_len": 512,
+    "size_mb": 1.447,
+    "adv_recall": 0.906,
+    "fpr": 0.015,
+    "pi_bypass": 0.037037,
+    "cpu_ms": 19.304
+  }
+}

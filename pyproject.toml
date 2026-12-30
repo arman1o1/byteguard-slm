@@ -1,0 +1,80 @@
+[project]
+name = "byteguard-slm"
+version = "0.1.0"
+description = "Prompt-injection-proof byte-level Transformer SLMs (1M-3.3M) for adversarial scam, phishing, homoglyph, and smishing detection."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Arman Aartiya" }]
+keywords = [
+    "slm",
+    "security",
+    "phishing-detection",
+    "prompt-injection",
+    "byte-level",
+    "transformer",
+    "homoglyph",
+    "onnx",
+    "webassembly",
+    "pytorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.2.0",
+]
+
+[project.optional-dependencies]
+data = [
+    "datasets>=3.0.0",
+]
+ml = [
+    "scikit-learn>=1.4.0",
+]
+onnx = [
+    "numpy>=1.26.0",
+    "onnx>=1.16.0",
+    "onnxruntime>=1.19.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/arman1o1/byteguard-slm"
+Demo = "https://arman1o1.github.io/byteguard-slm/"
+Repository = "https://github.com/arman1o1/byteguard-slm"
+Issues = "https://github.com/arman1o1/byteguard-slm/issues"
+
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/byteguard_slm/data.py" = ["E501"]
