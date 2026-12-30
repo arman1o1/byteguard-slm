@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import sys
 import time
@@ -123,6 +124,10 @@ def main() -> None:
     dummy_mask = torch.zeros((1, 64), dtype=torch.long)
     dummy_mask[0, :32] = 1
 
+    export_kwargs: dict[str, Any] = {}
+    if "dynamo" in inspect.signature(torch.onnx.export).parameters:
+        export_kwargs["dynamo"] = False
+
     torch.onnx.export(
         wrapper,
         (dummy_ids, dummy_mask),
@@ -138,6 +143,7 @@ def main() -> None:
         },
         opset_version=17,
         do_constant_folding=True,
+        **export_kwargs,
     )
     onnx_model = onnx.load(str(out_fp32))
     onnx.checker.check_model(onnx_model)
